@@ -1,0 +1,128 @@
+[
+  {
+    "category": "obat-bebas",
+    "name": "Paracetamol 500mg",
+    "price": 5000,
+    "stock": 200,
+    "description": "Obat penurun demam dan pereda nyeri yang efektif dan aman.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "obat-bebas",
+    "name": "Antasida Doen Tablet",
+    "price": 8500,
+    "stock": 150,
+    "description": "Meredakan sakit maag, kembung, dan rasa tidak nyaman di perut.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "obat-bebas",
+    "name": "Ibuprofen 400mg",
+    "price": 12000,
+    "stock": 100,
+    "description": "Antiinflamasi untuk meredakan nyeri otot, sakit kepala, dan demam.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "vitamin-suplemen",
+    "name": "Vitamin C 1000mg",
+    "price": 35000,
+    "stock": 80,
+    "description": "Suplemen vitamin C dosis tinggi untuk meningkatkan imunitas tubuh.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "vitamin-suplemen",
+    "name": "Multivitamin Lengkap",
+    "price": 65000,
+    "stock": 60,
+    "description": "Kombinasi lengkap vitamin dan mineral untuk vitalitas harian.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "vitamin-suplemen",
+    "name": "Omega-3 Fish Oil",
+    "price": 85000,
+    "stock": 45,
+    "description": "Minyak ikan kaya omega-3 untuk kesehatan jantung dan otak.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "alat-kesehatan",
+    "name": "Termometer Digital",
+    "price": 85000,
+    "stock": 30,
+    "description": "Termometer digital akurat dengan hasil dalam 60 detik.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "alat-kesehatan",
+    "name": "Tensimeter Digital",
+    "price": 285000,
+    "stock": 15,
+    "description": "Alat pengukur tekanan darah digital dengan memori 60 hasil.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "herbal-tradisional",
+    "name": "Jahe Merah Kapsul",
+    "price": 45000,
+    "stock": 70,
+    "description": "Ekstrak jahe merah untuk menghangatkan tubuh dan meningkatkan stamina.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "herbal-tradisional",
+    "name": "Madu Hitam Pahit",
+    "price": 95000,
+    "stock": 40,
+    "description": "Madu hitam pahit asli untuk menjaga kesehatan dan daya tahan tubuh.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "obat-resep",
+    "name": "Amoxicillin Trihydrate 500mg",
+    "price": 8500,
+    "stock": 150,
+    "description": "Antibiotik penicillin untuk mengobati infeksi bakteri pada saluran pernapasan, kulit, dan saluran kemih. Harus dengan resep dokter.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "obat-resep",
+    "name": "Amlodipine Besylate 5mg",
+    "price": 12000,
+    "stock": 200,
+    "description": "Obat antihipertensi golongan calcium channel blockers untuk mengatasi tekanan darah tinggi dan angina. Harus dengan resep dokter.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "obat-resep",
+    "name": "Metformin HCl 500mg",
+    "price": 9000,
+    "stock": 180,
+    "description": "Obat antidiabetes oral golongan biguanid untuk mengontrol kadar gula darah pada penderita diabetes tipe 2. Harus dengan resep dokter.",
+    "image": null,
+    "is_active": true
+  },
+  {
+    "category": "obat-resep",
+    "name": "Simvastatin 20mg",
+    "price": 15000,
+    "stock": 100,
+    "description": "Obat penurun kolesterol golongan statin untuk mengurangi kadar LDL dan trigliserida dalam darah. Harus dengan resep dokter.",
+    "image": null,
+    "is_active": true
+  }
+]
